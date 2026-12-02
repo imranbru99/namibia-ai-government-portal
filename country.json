@@ -1,0 +1,518 @@
+{
+  "name": "Namibia",
+  "slug": "namibia",
+  "iso2": "NA",
+  "accent": "#003580",
+  "capital": "Windhoek",
+  "officialName": "Republic of Namibia",
+  "tagline": "Windhoek cabinet desks for grants, health, and regional councils",
+  "population": "About 3.0 million",
+  "departmentsOnline": 8,
+  "languages": [
+    "English",
+    "Afrikaans",
+    "Oshiwambo",
+    "Khoekhoegowab"
+  ],
+  "heroVariant": "minimal",
+  "valueProps": [
+    "Follows the Nandi-Ndaitwah Cabinet portfolios announced in March 2025 and adjusted in April 2026",
+    "Separates social grants at Finance from welfare services at Gender Equality and Social Welfare",
+    "Routes regional-council papers through Urban and Rural Development by constituency"
+  ],
+  "priorityServices": [
+    "health-social-services",
+    "education-innovation",
+    "finance-social-grants",
+    "home-affairs-safety",
+    "urban-rural",
+    "agriculture-land"
+  ],
+  "nationalFocus": "Social grants, public hospitals, and constituency offices under the 2025 Cabinet.",
+  "geo": {
+    "levels": [
+      "Region",
+      "Constituency",
+      "Settlement"
+    ],
+    "regions": [
+      {
+        "name": "Khomas",
+        "districts": [
+          {
+            "name": "Windhoek East",
+            "areas": [
+              "Klein Windhoek",
+              "Ludwigsdorf"
+            ]
+          },
+          {
+            "name": "Windhoek Rural",
+            "areas": [
+              "Groot Aub",
+              "Mix"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Erongo",
+        "districts": [
+          {
+            "name": "Walvis Bay Urban",
+            "areas": [
+              "Kuisebmond",
+              "Narraville"
+            ]
+          },
+          {
+            "name": "Swakopmund",
+            "areas": [
+              "Mondesa",
+              "Tamariskia"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Oshana",
+        "districts": [
+          {
+            "name": "Oshakati East",
+            "areas": [
+              "Oshakati",
+              "Evululuko"
+            ]
+          },
+          {
+            "name": "Ondangwa Urban",
+            "areas": [
+              "Ondangwa",
+              "Oluno"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Zambezi",
+        "districts": [
+          {
+            "name": "Katima Mulilo Urban",
+            "areas": [
+              "Katima Mulilo",
+              "Cowboy"
+            ]
+          },
+          {
+            "name": "Kabbe North",
+            "areas": [
+              "Impalila",
+              "Kasika"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "quality": {
+    "unique": true,
+    "featuresComplete": true,
+    "readmeContact": true,
+    "version": 2
+  },
+  "governmentForm": "Unitary presidential republic. The President appoints the Cabinet under Chapter 6 of the Constitution, and ministers also sit in the National Assembly.",
+  "executive": "President Netumbo Nandi-Ndaitwah took office on 21 March 2025. Vice President Lucia Witbooi and Prime Minister Elijah Ngurare sit with her Cabinet, which was announced on 22 March 2025 and adjusted again on 2 April 2026. Checked 2 December 2026 against the current heads-of-government list and the cabinet page cited below.",
+  "repoDescription": "Namibia citizen desk for the Nandi-Ndaitwah Cabinet in Windhoek, including Finance and Social Grants Management, Health and Social Services, and the Ministry of Urban and Rural Development.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Cabinet_of_Namibia",
+    "https://www.namibian.com.na/president-netumbo-nandi-ndaitwah-announces-new-ministerial-appointments-at-state-house-event/"
+  ],
+  "ministries": [
+    {
+      "slug": "health-social-services",
+      "name": "Ministry of Health and Social Services",
+      "icon": "Stethoscope",
+      "description": "Cabinet portfolio under Dr Esperance Luvindao for district hospitals, clinics, and social-service referrals in the regional health directorates.",
+      "services": [
+        {
+          "name": "Patient file at a district hospital",
+          "description": "Open or transfer a public patient file at the district hospital named by your constituency."
+        },
+        {
+          "name": "Clinic referral into Windhoek",
+          "description": "Request a referral from a regional clinic into a Windhoek referral hospital."
+        },
+        {
+          "name": "Social-service intake at the health ministry",
+          "description": "Ask the ministry's social-service side to open a case that starts in a clinic rather than a police station."
+        }
+      ],
+      "commonIssues": [
+        "File still held at the old district hospital",
+        "Referral rejected because the clinic stamp is missing",
+        "Newborn not added to the mother's file"
+      ],
+      "documentTips": [
+        "Bring the Namibian identity document or birth certificate and the clinic card.",
+        "Referral letters need the regional health directorate stamp if the receiving hospital is in another region."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Transfer a public hospital file",
+          "steps": [
+            {
+              "title": "Name the old and new facilities",
+              "body": "Select the region and constituency so the request names both the clinic you leave and the district hospital you join."
+            },
+            {
+              "title": "Carry the identity document",
+              "body": "The clerk matches the file to the ID number before releasing copies."
+            },
+            {
+              "title": "Confirm the receiving clinic",
+              "body": "The new district keeps the transfer note with the patient card."
+            }
+          ]
+        }
+      ],
+      "role": "health"
+    },
+    {
+      "slug": "education-innovation",
+      "name": "Ministry of Education, Innovation, Youth, Sports, Arts and Culture",
+      "icon": "GraduationCap",
+      "description": "Cabinet portfolio under Sanet Steenkamp covering public schools, innovation programmes, youth services, and arts institutions.",
+      "services": [
+        {
+          "name": "Public school admission",
+          "description": "Apply for a place in a government school through the regional education directorate."
+        },
+        {
+          "name": "Grade transcript for a public school",
+          "description": "Request the official progress record from the school and the regional office."
+        },
+        {
+          "name": "Youth programme registration",
+          "description": "Enrol a young person in a ministry youth programme run in the region."
+        }
+      ],
+      "commonIssues": [
+        "School says the constituency is outside its circuit",
+        "Transcript still shows a previous surname",
+        "Youth programme full for the current school term"
+      ],
+      "documentTips": [
+        "Admission packs need the birth certificate and the parent's identity document.",
+        "Transcript requests should quote the learner's EMIS-style school number if the school has already issued one."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Apply for a government school place",
+          "steps": [
+            {
+              "title": "Select the circuit",
+              "body": "The regional directorate places learners by constituency, so start with the settlement where the child lives."
+            },
+            {
+              "title": "Upload the birth record",
+              "body": "The name must match the birth certificate before the school can reserve a place."
+            },
+            {
+              "title": "Watch the regional reply",
+              "body": "The directorate, not the old school, confirms the new placement."
+            }
+          ]
+        }
+      ],
+      "role": "education"
+    },
+    {
+      "slug": "finance-social-grants",
+      "name": "Ministry of Finance and Social Grants Management",
+      "icon": "Banknote",
+      "description": "Cabinet portfolio under Erica Shafudah that combines the treasury with administration of Namibia's social grants.",
+      "services": [
+        {
+          "name": "Social grant application",
+          "description": "Apply for an old-age, disability, or child grant through the grants administration the ministry now holds."
+        },
+        {
+          "name": "Grant bank-detail change",
+          "description": "Update the account that receives a grant after a bank or constituency move."
+        },
+        {
+          "name": "Tax clearance for a tender",
+          "description": "Request the finance ministry clearance suppliers need for a government tender."
+        }
+      ],
+      "commonIssues": [
+        "Grant paused after a death was not reported",
+        "Bank account name does not match the identity document",
+        "Tax clearance expired before the tender closed"
+      ],
+      "documentTips": [
+        "Grant files need the Namibian ID and, for child grants, the birth certificates of the children.",
+        "Bank letters must show the account holder exactly as printed on the ID."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Apply for a social grant",
+          "steps": [
+            {
+              "title": "Choose the grant type",
+              "body": "Old-age, disability, and child grants ask for different proof, so name the grant before you upload papers."
+            },
+            {
+              "title": "Prove identity and residence",
+              "body": "The regional office checks the ID against the constituency you selected."
+            },
+            {
+              "title": "Record the pay point",
+              "body": "Keep the grant reference and the bank letter together for the first payment check."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "home-affairs-safety",
+      "name": "Ministry of Home Affairs, Immigration, Safety and Security",
+      "icon": "Shield",
+      "description": "Cabinet portfolio under Lucia Iipumbu covering civil registration, immigration, and the safety and security services.",
+      "services": [
+        {
+          "name": "Birth certificate copy",
+          "description": "Order a civil-registration copy of a birth certificate from Home Affairs."
+        },
+        {
+          "name": "Passport booklet application",
+          "description": "Apply for a Namibian passport booklet at the regional home-affairs office."
+        },
+        {
+          "name": "Residence permit enquiry",
+          "description": "Ask immigration about the status of a residence or work-related permit."
+        }
+      ],
+      "commonIssues": [
+        "Birth certificate spelling differs from the ID",
+        "Passport interview slot only offered in Windhoek",
+        "Permit file number not recognised at the border"
+      ],
+      "documentTips": [
+        "Passport applications need the ID, photos to the published specification, and the previous booklet if it has not expired by loss.",
+        "Civil-registration corrections need the supporting hospital or church record, not only a sworn statement."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Order a birth certificate copy",
+          "steps": [
+            {
+              "title": "Search the civil register",
+              "body": "Enter the name, date, and place of birth as they were first recorded in the region."
+            },
+            {
+              "title": "Pay the copy fee",
+              "body": "Keep the receipt; the regional office quotes it when the certificate is ready."
+            },
+            {
+              "title": "Check the spelling before you leave",
+              "body": "Corrections are a separate file if the copy does not match the ID."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "urban-rural",
+      "name": "Ministry of Urban and Rural Development",
+      "icon": "Building2",
+      "description": "Cabinet portfolio under Sankwasa James Sankwasa for regional councils, local authorities, and housing and settlement administration.",
+      "services": [
+        {
+          "name": "Local-authority account opening",
+          "description": "Open a rates or services account with the local authority in your constituency."
+        },
+        {
+          "name": "Building-plan submission",
+          "description": "Lodge a house plan with the local authority that covers the settlement."
+        },
+        {
+          "name": "Regional-council proof of residence",
+          "description": "Ask the regional council for a residence letter other ministries accept."
+        }
+      ],
+      "commonIssues": [
+        "Rates account still in a seller's name",
+        "Plan returned because the erf number is wrong",
+        "Residence letter older than the receiving ministry allows"
+      ],
+      "documentTips": [
+        "Building plans need the erf diagram and the owner's ID or the company documents.",
+        "Residence letters should state the constituency and the date the council checked the roll."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Open a local-authority account",
+          "steps": [
+            {
+              "title": "Find the local authority",
+              "body": "Windhoek, Walvis Bay, and a village council do not share one counter, so pick the settlement first."
+            },
+            {
+              "title": "Match the erf to the ID",
+              "body": "The clerk ties the account to the owner or lawful occupier named on the papers."
+            },
+            {
+              "title": "Keep the account number",
+              "body": "Grants and school files sometimes ask for this number as proof of address."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "agriculture-land",
+      "name": "Ministry of Agriculture, Fisheries, Water and Land Reform",
+      "icon": "Wheat",
+      "description": "Cabinet portfolio under Inge Zaamwani-Kamwi since May 2025, covering farms, fisheries, water, and land reform.",
+      "services": [
+        {
+          "name": "Land-reform application update",
+          "description": "Check the status of a resettlement or land-reform application with the ministry."
+        },
+        {
+          "name": "Veterinary movement permit",
+          "description": "Obtain a permit before moving livestock out of a constituency."
+        },
+        {
+          "name": "Water-point registration",
+          "description": "Register a rural water point so the constituency is included in maintenance rounds."
+        }
+      ],
+      "commonIssues": [
+        "Resettlement file missing a constituency map",
+        "Movement permit refused during a disease control notice",
+        "Water point registered to a committee that no longer exists"
+      ],
+      "documentTips": [
+        "Livestock permits need the latest veterinary inspection note.",
+        "Land files should include the regional council letter that identifies the farm or communal area."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Request a livestock movement permit",
+          "steps": [
+            {
+              "title": "State the origin and destination",
+              "body": "Name both constituencies. A permit that only says the region is sent back."
+            },
+            {
+              "title": "Attach the veterinary note",
+              "body": "The agriculture office checks the inspection date before it signs."
+            },
+            {
+              "title": "Travel with the paper copy",
+              "body": "Checkpoints ask for the permit, not a photograph of the application."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "works-transport",
+      "name": "Ministry of Works and Transport",
+      "icon": "Bus",
+      "description": "Cabinet portfolio under Veikko Nekundi for roads, government buildings, and transport regulation.",
+      "services": [
+        {
+          "name": "Driving licence card renewal",
+          "description": "Renew a Namibian driving licence card through the transport administration."
+        },
+        {
+          "name": "Vehicle roadworthiness booking",
+          "description": "Book the test a vehicle needs before the licence disc is issued."
+        },
+        {
+          "name": "Road reserve enquiry",
+          "description": "Ask whether a planned driveway or access crosses a proclaimed road reserve."
+        }
+      ],
+      "commonIssues": [
+        "Licence card delayed after a region transfer",
+        "Roadworthiness failed on lights that were repaired the same day",
+        "Road-reserve answer quotes the wrong kilometre marker"
+      ],
+      "documentTips": [
+        "Licence renewals need the ID and the current card, or a police declaration if the card is lost.",
+        "Roadworthiness bookings should name the testing station in the region, not a private garage."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Renew a driving licence card",
+          "steps": [
+            {
+              "title": "Check the card expiry",
+              "body": "Start with the region where the card was last issued if you have not transferred it."
+            },
+            {
+              "title": "Book the eye test if asked",
+              "body": "The transport office tells you which testing station in the constituency can do it."
+            },
+            {
+              "title": "Collect the card against the ID",
+              "body": "The new card is handed over only when the identity document matches the file."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "gender-welfare",
+      "name": "Ministry of Gender Equality and Social Welfare",
+      "icon": "HandHeart",
+      "description": "Cabinet portfolio under Emma Kantema-Gaomas for gender-equality programmes and social welfare services that sit outside the grants ledger at Finance.",
+      "services": [
+        {
+          "name": "Gender-based violence shelter referral",
+          "description": "Ask the ministry for a referral path to a shelter or protection service in the region."
+        },
+        {
+          "name": "Community welfare group registration",
+          "description": "Register a constituency welfare group so it can work with the ministry."
+        },
+        {
+          "name": "Child welfare enquiry",
+          "description": "Open an enquiry when a child's care arrangement needs a social welfare officer."
+        }
+      ],
+      "commonIssues": [
+        "Shelter referral sent to a region that has no bed",
+        "Group registration missing the constituency letter",
+        "Child file opened under the wrong parent"
+      ],
+      "documentTips": [
+        "Child enquiries need the birth certificate and the caregiver's ID.",
+        "Group registrations need a short constitution and the regional council acknowledgement."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Open a child welfare enquiry",
+          "steps": [
+            {
+              "title": "Name the child and the caregiver",
+              "body": "The officer needs both identity documents before a home visit is scheduled."
+            },
+            {
+              "title": "Select the constituency",
+              "body": "Visits are assigned from the regional office that covers that constituency."
+            },
+            {
+              "title": "Keep the case number",
+              "body": "Later grant questions at Finance should quote this welfare case number."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
